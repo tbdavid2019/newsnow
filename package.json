@@ -116,6 +116,7 @@
       "workerd"
     ],
     "overrides": {
+      "css-what": "8.1.0",
       "vite-plugin-with-nitro>h3": "npm:h3-nightly@1.15.4-20250730-094032-325a62b",
       "nitro-go>h3": "npm:h3-nightly@1.15.4-20250730-094032-325a62b",
       "@babel/core": "^7.29.6",

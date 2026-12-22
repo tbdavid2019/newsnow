@@ -13,6 +13,7 @@ overrides:
   react: ^19.0.4
   vite: ^7.3.8
   css-what: 8.1.0
+  cron-parser: ^5.10.1
   vite-plugin-with-nitro>h3: npm:h3-nightly@1.15.4-20250730-094032-325a62b
   nitro-go>h3: npm:h3-nightly@1.15.4-20250730-094032-325a62b
   '@babel/core': ^7.29.6
@@ -4082,10 +4083,9 @@ packages:
     resolution: {integrity: sha512-piICUB6ei4IlTv1+653yq5+KoqfBYmj9bw6LqXoOneTMDXk5nM1qt12mFW1caG3LlJXEKW1Bp0WggEmIfQB34g==}
     engines: {node: '>= 14'}
 
-  cron-parser@4.9.0:
-    resolution: {integrity: sha512-p0SaNjrHOnQeR8/VnfGbmg9te2kfyYSQ7Sc/j/6DtPL3JQvKxmjO9TSjNFpujqV3vEYYBvNNvXSxzyksBWAx1Q==}
-    engines: {node: '>=12.0.0'}
-    deprecated: v4 is no longer maintained, upgrade to v5
+  cron-parser@5.11.0:
+    resolution: {integrity: sha512-xdyeE3iQWwgRPaS3DJfVD/ZJ5doAdR6xZ8nSXxwWhfupKAUJ32kJKSYGycYl7BWNWoZUXsXKnizs/GcR2DkHyA==}
+    engines: {node: '>=18'}
 
   croner@9.1.0:
     resolution: {integrity: sha512-p9nwwR4qyT5W996vBZhdvBCnMhicY5ytZkR4D1Xj0wuTDEiMnjwR57Q3RXYY/s0EpX6Ay3vgIcfaR+ewGHsi+g==}
@@ -9189,7 +9189,7 @@ snapshots:
       '@netlify/dev-utils': 2.2.0
       '@netlify/serverless-functions-api': 1.41.2
       '@netlify/zip-it-and-ship-it': 12.2.1(rollup@4.67.4)
-      cron-parser: 4.9.0
+      cron-parser: 5.11.0
       decache: 4.6.2
       extract-zip: '@electron-internal/extract-zip@1.0.6'
       is-stream: 4.0.1
@@ -11185,7 +11185,7 @@ snapshots:
       crc-32: 1.2.2
       readable-stream: 4.8.0
 
-  cron-parser@4.9.0:
+  cron-parser@5.11.0:
     dependencies:
       luxon: 3.7.2
 

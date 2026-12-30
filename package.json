@@ -172,7 +172,8 @@
       "zod": "4.6.6",
       "deepmerge": "npm:@stackline/deepmerge@1.1.0",
       "extract-zip": "npm:@electron-internal/extract-zip@1.0.6",
-      "domutils": "^4.1.0"
+      "domutils": "^4.1.0",
+      "ua-parser-js@^1": "1.0.42"
     }
   },
   "resolutions": {
